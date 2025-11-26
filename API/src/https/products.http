@@ -1,0 +1,38 @@
+@url = http://localhost:3000
+
+###
+GET {{url}}/api/products
+###
+GET {{url}}/api/products?filter=Product 1
+###
+GET {{url}}/api/products/8a811ddd-c740-11f0-aec3-088fc32827a3
+###
+POST {{url}}/api/products
+Content-Type: application/json
+
+{
+    "name": "Product 1",
+    "description": "Product 1",
+    "price": 1,
+    "sku": "Product 1",
+    "quantity": 1,
+    "author_id": "8a7e3c41-c740-11f0-aec3-088fc32827a3",
+    "category_id": "79ee226d-8e33-42d0-9c11-7c81c1f1cf61",
+    "supplier_id": "8a81aba3-c740-11f0-aec3-088fc32827a3"
+}
+###
+PUT {{url}}/api/products/8a811ddd-c740-11f0-aec3-088fc32827a3
+Content-Type: application/json
+
+{
+    "name": "Product 2",
+    "description": "Product 2",
+    "price": 2,
+    "sku": "Product 2",
+    "quantity": 2,
+    "author_id": "07feaf35-975d-4e45-913a-74f90c5371d4",
+    "category_id": "79ee226d-8e33-42d0-9c11-7c81c1f1cf61",
+    "supplier_id": "8a83c41d-c740-11f0-aec3-088fc32827a3"
+}
+###
+DELETE {{url}}/api/products/8a811ddd-c740-11f0-aec3-088fc32827a3

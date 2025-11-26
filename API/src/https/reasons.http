@@ -1,0 +1,28 @@
+@url = http://localhost:3000
+
+###
+GET {{url}}/api/reasons
+###
+GET {{url}}/api/reasons?filter=Reason 1
+###
+GET {{url}}/api/reasons/8a811ddd-c740-11f0-aec3-088fc32827a3
+###
+POST {{url}}/api/reasons
+Content-Type: application/json
+
+{
+    "name": "Reason 1",
+    "type": "IN",
+    "author_id": "8a7e3c41-c740-11f0-aec3-088fc32827a3"
+}
+###
+PUT {{url}}/api/reasons/8a811ddd-c740-11f0-aec3-088fc32827a3
+Content-Type: application/json
+
+{
+    "name": "Reason 2",
+    "type": "OUT",
+    "author_id": "8a7e3c41-c740-11f0-aec3-088fc32827a3"
+}
+###
+DELETE {{url}}/api/reasons/8a811ddd-c740-11f0-aec3-088fc32827a3

@@ -1,0 +1,14 @@
+@url = http://localhost:3000
+
+###
+GET {{url}}/api/users
+
+###
+POST {{url}}/api/users/register
+Content-Type: application/json
+
+{
+    "name": "das2",
+    "email": "admin_175264456100@gmail.com",
+    "password": "Hola123"
+}

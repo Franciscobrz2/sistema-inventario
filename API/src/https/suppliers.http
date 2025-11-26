@@ -1,0 +1,32 @@
+@url = http://localhost:3000
+
+###
+GET {{url}}/api/suppliers
+###
+GET {{url}}/api/suppliers?filter=Supplier 1
+###
+GET {{url}}/api/suppliers/8a811ddd-c740-11f0-aec3-088fc32827a3
+###
+POST {{url}}/api/suppliers
+Content-Type: application/json
+
+{
+    "name": "Supplier 1",
+    "contact_name": "Contact 1",
+    "phone": "123456789",
+    "email": "supplier1@test.com",
+    "author_id": "07feaf35-975d-4e45-913a-74f90c5371d4"
+}
+###
+PUT {{url}}/api/suppliers/8a811ddd-c740-11f0-aec3-088fc32827a3
+Content-Type: application/json
+
+{
+    "name": "Supplier 2",
+    "contact_name": "Contact 2",
+    "phone": "987654321",
+    "email": "supplier2@test.com",
+    "author_id": "07feaf35-975d-4e45-913a-74f90c5371d4"
+}
+###
+DELETE {{url}}/api/suppliers/8a811ddd-c740-11f0-aec3-088fc32827a3

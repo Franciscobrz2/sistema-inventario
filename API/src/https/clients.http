@@ -1,0 +1,29 @@
+@url = http://localhost:3000
+
+###
+GET {{url}}/api/clients
+###
+GET {{url}}/api/clients?filter=Juan%20Perez
+###
+GET {{url}}/api/clients/8a84d668-c740-11f0-aec3-088fc32827a3
+###
+POST {{url}}/api/clients
+Content-Type: application/json
+
+{
+    "name": "das2",
+    "email": "admin_175264456100@gmail.com",
+    "phone": "123456789"
+}
+###
+PUT {{url}}/api/clients/3acc5a1f-cd70-4464-839c-5d7f4649c6b4
+Content-Type: application/json
+
+{
+    "name": "perez",
+    "email": "admin_175264456100@gmail.com",
+    "phone": "1234567879"
+}
+
+###
+DELETE {{url}}/api/clients/8a84d668-c740-11f0-aec3-088fc32827a3

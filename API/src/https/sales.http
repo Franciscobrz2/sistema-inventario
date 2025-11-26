@@ -1,0 +1,26 @@
+@url = http://localhost:3000
+
+###
+GET {{url}}/api/sales
+###
+GET {{url}}/api/sales?filter=Product 1
+###
+GET {{url}}/api/sales/8a85f6fc-c740-11f0-aec3-088fc32827a3
+###
+POST {{url}}/api/sales
+Content-Type: application/json
+
+{
+    "client_id": "08568496-1895-432e-9b14-d674739d8320",
+    "author_id": "07feaf35-975d-4e45-913a-74f90c5371d4"
+}
+###
+PUT {{url}}/api/sales/8a811ddd-c740-11f0-aec3-088fc32827a3
+Content-Type: application/json
+
+{
+    "client_id": "Product 2",
+    "author_id": "Product 2"
+}
+###
+DELETE {{url}}/api/sales/8a811ddd-c740-11f0-aec3-088fc32827a3

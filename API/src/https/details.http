@@ -1,0 +1,32 @@
+@url = http://localhost:3000
+
+###
+GET {{url}}/api/details
+###
+GET {{url}}/api/details?filter=8a85f6fc-c740-11f0-aec3-088fc32827a3
+###
+GET {{url}}/api/details/8a85f6fc-c740-11f0-aec3-088fc32827a3
+###
+POST {{url}}/api/details
+Content-Type: application/json
+
+{
+    "product_id": "457fbb95-5d3f-4fb8-8740-a8e56ceab5c3",
+    "sale_id": "8a85f6fc-c740-11f0-aec3-088fc32827a3",
+    "quantity": 1,
+    "price_unit": 1,
+    "subtotal": 1
+}
+###
+PUT {{url}}/api/details/8a85f6fc-c740-11f0-aec3-088fc32827a3
+Content-Type: application/json
+
+{
+    "product_id": "457fbb95-5d3f-4fb8-8740-a8e56ceab5c3",
+    "sale_id": "8a85f6fc-c740-11f0-aec3-088fc32827a3",
+    "quantity": 1,
+    "price_unit": 1,
+    "subtotal": 1
+}
+###
+DELETE {{url}}/api/details/8a85f6fc-c740-11f0-aec3-088fc32827a3
