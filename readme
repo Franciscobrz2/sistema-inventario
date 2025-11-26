@@ -1,0 +1,30 @@
+src/
+  config/
+  routes/
+  controllers/
+  services/
+  repositories/
+  models/
+  utils/
+
+
+-Controller
+
+Recibe la petición HTTP.
+Valida datos de entrada.
+Llama al service.
+Devuelve la respuesta HTTP.
+Nunca contiene lógica de negocio.
+
+-Service
+
+Contiene la lógica de negocio.
+Orquesta y aplica reglas.
+Llama al repository.
+No sabe nada de HTTP ni Express.
+
+-Repository
+
+Se encarga de hablar con la base de datos.
+Tiene funciones CRUD puras.
+No implementa lógica de negocio.
